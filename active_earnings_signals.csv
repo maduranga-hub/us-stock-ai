@@ -1,3 +1,9 @@
 symbol,price,type,earnings_date,mkt_cap,name
-DE,613.76,earnings,2026-11-25,0,Deere & Company
-LI,10.7,earnings,2026-11-25,0,Li Auto Inc.
+MRVL,144.93,earnings,2026-12-01,0,"Marvell Technology, Inc."
+CRM,193.56,earnings,2026-12-02,0,"Salesforce, Inc."
+BMO,158.62,earnings,2026-12-02,0,Bank of Montreal
+BNS,84.55,earnings,2026-12-02,0,The Bank of Nova Scotia
+SNOW,291.21,earnings,2026-12-02,0,Snowflake Inc.
+TCOM,41.24,earnings,2026-12-01,0,Trip.com Group Limited
+CRDO,120.43,earnings,2026-12-01,0,Credo Technology Group Holding Ltd
+CPRT,31.95,earnings,2026-12-01,0,"Copart, Inc."
