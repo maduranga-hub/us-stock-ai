@@ -1,9 +1,12 @@
 symbol,price,type,earnings_date,mkt_cap,name
-MRVL,144.93,earnings,2026-12-01,0,"Marvell Technology, Inc."
-CRM,193.56,earnings,2026-12-02,0,"Salesforce, Inc."
-BMO,158.62,earnings,2026-12-02,0,Bank of Montreal
-BNS,84.55,earnings,2026-12-02,0,The Bank of Nova Scotia
-SNOW,291.21,earnings,2026-12-02,0,Snowflake Inc.
-TCOM,41.24,earnings,2026-12-01,0,Trip.com Group Limited
-CRDO,120.43,earnings,2026-12-01,0,Credo Technology Group Holding Ltd
-CPRT,31.95,earnings,2026-12-01,0,"Copart, Inc."
+RY,185.36,earnings,2026-12-03,0,Royal Bank of Canada
+TD,115.23,earnings,2026-12-03,0,The Toronto-Dominion Bank
+CRM,194.49,earnings,2026-12-02,0,"Salesforce, Inc."
+BMO,156.36,earnings,2026-12-02,0,Bank of Montreal
+CM,103.24,earnings,2026-12-03,0,Canadian Imperial Bank of Commerce
+BNS,84.21,earnings,2026-12-02,0,The Bank of Nova Scotia
+SNOW,299.72,earnings,2026-12-02,0,Snowflake Inc.
+KR,66.31,earnings,2026-12-03,0,The Kroger Co.
+DG,134.43,earnings,2026-12-03,0,Dollar General Corporation
+VEEV,265.71,earnings,2026-12-03,0,Veeva Systems Inc.
+ULTA,644.64,earnings,2026-12-03,0,"Ulta Beauty, Inc."
