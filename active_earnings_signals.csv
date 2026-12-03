@@ -1,12 +1,2 @@
 symbol,price,type,earnings_date,mkt_cap,name
-RY,185.36,earnings,2026-12-03,0,Royal Bank of Canada
-TD,115.23,earnings,2026-12-03,0,The Toronto-Dominion Bank
-CRM,194.49,earnings,2026-12-02,0,"Salesforce, Inc."
-BMO,156.36,earnings,2026-12-02,0,Bank of Montreal
-CM,103.24,earnings,2026-12-03,0,Canadian Imperial Bank of Commerce
-BNS,84.21,earnings,2026-12-02,0,The Bank of Nova Scotia
-SNOW,299.72,earnings,2026-12-02,0,Snowflake Inc.
-KR,66.31,earnings,2026-12-03,0,The Kroger Co.
-DG,134.43,earnings,2026-12-03,0,Dollar General Corporation
-VEEV,265.71,earnings,2026-12-03,0,Veeva Systems Inc.
-ULTA,644.64,earnings,2026-12-03,0,"Ulta Beauty, Inc."
+RY,188.4,earnings,2026-12-03,0,Royal Bank of Canada
