@@ -1,7 +1,5 @@
 symbol,price,type,earnings_date,mkt_cap,name
-AVGO,310.22,earnings,2026-12-09,0,Broadcom Inc.
-ADBE,214.91,earnings,2026-12-09,0,Adobe Inc.
-SNPS,399.9,earnings,2026-12-08,0,"Synopsys, Inc."
-AZO,3237.06,earnings,2026-12-08,0,"AutoZone, Inc."
-SUNB,80.64,earnings,2026-12-08,0,"Sunbelt Rentals Holdings, Inc."
-CASY,718.55,earnings,2026-12-08,0,"Casey's General Stores, Inc."
+AVGO,312.04,earnings,2026-12-09,0,Broadcom Inc.
+COST,1085.86,earnings,2026-12-10,0,Costco Wholesale Corporation
+ADBE,220.58,earnings,2026-12-09,0,Adobe Inc.
+CIEN,263.74,earnings,2026-12-10,0,Ciena Corporation
