@@ -1,3 +1,6 @@
 symbol,price,type,earnings_date,mkt_cap,name
-JBL,233.47,earnings,2026-12-16,0,Jabil Inc.
-HEI,364.99,earnings,2026-12-15,0,HEICO Corporation
+MU,743.26,earnings,2026-12-17,0,"Micron Technology, Inc."
+ACN,227.78,earnings,2026-12-17,0,Accenture plc
+CTAS,216.53,earnings,2026-12-17,0,Cintas Corporation
+NKE,33.8,earnings,2026-12-17,0,"NIKE, Inc."
+JBL,237.56,earnings,2026-12-16,0,Jabil Inc.
